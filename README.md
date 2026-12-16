@@ -111,11 +111,12 @@ AI AGENT RESPONSE:
 Artificial Intelligence is a technology
 that enables machines to perform tasks
 that typically require human intelligence.
-##  Screenshot
 
-<img width="959" height="599" alt="image" src="https://github.com/user-attachments/assets/b68c2ea2-70b1-4389-92c8-81a249f26186" />
 
 ```
+## 📸 Screenshot
+<img width="845" height="506" alt="image" src="https://github.com/user-attachments/assets/431dfbdb-a336-497e-a283-f8b1f8e70382" />
+
 
 ##  Security
 
