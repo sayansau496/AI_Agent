@@ -112,7 +112,8 @@ Artificial Intelligence is a technology
 that enables machines to perform tasks
 that typically require human intelligence.
 ##  Screenshot
-<img width="959" height="599" alt="image" src="https://github.com/user-attachments/assets/dd5e33bf-eaac-4d06-b0ce-cd91ce99944a" />
+
+<img width="959" height="599" alt="image" src="https://github.com/user-attachments/assets/b68c2ea2-70b1-4389-92c8-81a249f26186" />
 
 ```
 
