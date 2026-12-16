@@ -1,4 +1,4 @@
-# 🤖 Python Simple AI Agent
+#  Python Simple AI Agent
 
 ![Python](https://img.shields.io/badge/Python-3.8%2B-blue?logo=python&logoColor=white)
 ![AI](https://img.shields.io/badge/AI-Gemini-orange)
@@ -9,16 +9,16 @@ A simple **Gemini-Powered AI Agent** built with Python that allows users to inte
 
 Users can ask questions, receive AI-generated responses, and continue conversations through an easy-to-use interactive menu.
 
-## ✨ Features
+##  Features
 
-- 🤖 Gemini-powered AI responses
-- 💬 Interactive question-and-answer system
-- 🖥️ Simple command-line interface
-- 🔄 Ask multiple questions in one session
-- ⚠️ Input validation and error handling
-- 🚪 Easy exit functionality
+-  Gemini-powered AI responses
+- Interactive question-and-answer system
+-  Simple command-line interface
+- Ask multiple questions in one session
+-  Input validation and error handling
+-  Easy exit functionality
 
-## 📁 Project Structure
+##  Project Structure
 
 ```text
 Python-Simple-AI-Agent/
@@ -31,14 +31,14 @@ Python-Simple-AI-Agent/
 └── README.md
 ```
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 - Python
 - Google Gemini API
 - Generative AI
 - Command Line Interface (CLI)
 
-## ⚙️ Installation & Setup
+##  Installation & Setup
 
 **1. Clone the repository**
 
@@ -74,7 +74,7 @@ Make sure your `agent.py` loads this environment variable.
 python main.py
 ```
 
-## 🚀 Application Menu
+##  Application Menu
 
 ```text
 ===================================
@@ -86,7 +86,7 @@ python main.py
 Enter your choice:
 ```
 
-## 💡 How It Works
+##  How It Works
 
 1. Run the Python application.
 2. Select option `1` to ask the AI agent a question.
@@ -111,12 +111,12 @@ AI AGENT RESPONSE:
 Artificial Intelligence is a technology
 that enables machines to perform tasks
 that typically require human intelligence.
-## 📸 Screenshot
+##  Screenshot
 <img width="959" height="599" alt="image" src="https://github.com/user-attachments/assets/dd5e33bf-eaac-4d06-b0ce-cd91ce99944a" />
 
 ```
 
-## 🔐 Security
+##  Security
 
 - Never upload your Gemini API key to GitHub.
 - Keep `.env` inside `.gitignore`.
@@ -132,7 +132,7 @@ venv/
 .venv/
 ```
 
-## 🎯 Future Enhancements
+##  Future Enhancements
 
 - Conversation memory
 - Chat history storage
@@ -141,16 +141,16 @@ venv/
 - Multiple AI model integration
 - Document-based question answering
 
-## 👨‍💻 Author
+##  Author
 
 **Sayan Sau**
 
 Python | Artificial Intelligence | Generative AI
 
-## ⭐ Thanks to Mrs Arpita Gupta madam & Mr Amitava Chattapadhay sir (CoE Kolkata)
+##  Thanks to Mrs Arpita Gupta madam & Mr Amitava Chattapadhay sir (CoE Kolkata)
 
 If you find this project useful, please give it a ⭐ on GitHub!
 
 ---
 
-**Built with ❤️ using Python and Google Gemini AI.**
+**Built with  using Python and Google Gemini AI.**
